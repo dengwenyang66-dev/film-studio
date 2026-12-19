@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "film-studio",
+  "version": "0.1.2",
+  "description": "Codex dialogue and visual production workbench for Asian live-action Korean drama assets.",
+  "author": {
+    "name": "Codex"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "映画制作台",
+        "shortDescription": "剧本资产与 Codex 原生生图",
+        "longDescription": "在 Codex 对话中核对原剧本与总体美术，按人物、场景、分集状态生成真实图片并回写到对应资产候选卡片。",
+        "developerName": "Codex",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive",
+          "Write"
+        ],
+        "defaultPrompt": "打开映画制作台，查看当前项目的人物、场景和图片候选。"
+      }
+    }
+  }
+}
